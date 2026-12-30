@@ -868,3 +868,45 @@ footer p {
 }
 
 /* END ACMDEGREAT MEDIA SECTION */
+/* FAQ SECTION */
+.faq-section {
+    padding: 70px 20px;
+    background: #f5f8ff;
+    color: #172554;
+}
+
+.faq-section h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.faq-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item {
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    border-left: 4px solid #2563eb;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    padding: 18px;
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #172554;
+}
+
+.faq-item p {
+    margin-top: 14px;
+    line-height: 1.7;
+    color: #475569;
+}
