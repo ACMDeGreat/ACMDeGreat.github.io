@@ -413,48 +413,160 @@ body {
 }
 
 
-/* ================================
-   SOCIAL MEDIA
+
+/* =================================
+   ACMDEGREAT SOCIAL MEDIA
+   VERTICAL COLUMN DESIGN
 ================================ */
 
 .social-section {
-  text-align: center;
-
-  padding: 70px 7%;
-
-  background: #000;
-
+  padding: 65px 7%;
+  background: #050505;
   border-top: 1px solid #222;
 }
 
-.social-section h2 {
-  color: #d4af37;
-  margin-bottom: 25px;
+.social-section .section-title {
+  margin-bottom: 15px;
 }
 
-.social-links {
+.social-section .section-title h2 {
+  color: #087BFF;
+}
+
+.social-section .section-title p {
+  color: #16A34A;
+}
+
+.social-intro {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.social-list {
+  max-width: 650px;
+  margin: auto;
+
   display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
+  flex-direction: column;
+  gap: 15px;
 }
 
-.social-links a {
-  color: #cfcfcf;
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  width: 100%;
+  padding: 15px 20px;
+
+  background: linear-gradient(135deg, #101b35, #080d1b);
+
+  border: 1px solid #174b91;
+  border-radius: 12px;
+
+  color: #ffffff;
   text-decoration: none;
 
-  padding: 10px 16px;
+  font-size: 17px;
+  font-weight: bold;
 
-  border: 1px solid #444;
-  border-radius: 7px;
-
-  transition: 0.3s;
+  transition: 0.3s ease;
 }
 
-.social-links a:hover {
+.social-link:hover {
+  background: #102d60;
+  border-color: #087BFF;
+  transform: translateX(5px);
+}
+
+.social-icon {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 9px;
+
   color: #ffffff;
-  border-color: #4da3ff;
-  background: #111;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.social-arrow {
+  margin-left: auto;
+  color: #ff263b;
+  font-size: 25px;
+}
+
+/* PLATFORM COLOURS */
+
+.youtube-icon {
+  background: #ff0000;
+}
+
+.tiktok-icon {
+  background: #111111;
+  border: 1px solid #ffffff;
+}
+
+.audiomack-icon {
+  background: #e58a00;
+}
+
+.facebook-icon {
+  background: #1877F2;
+}
+
+.x-icon {
+  background: #000000;
+  border: 1px solid #777;
+}
+
+.instagram-icon {
+  background: linear-gradient(
+    135deg,
+    #833ab4,
+    #fd1d1d,
+    #fcb045
+  );
+}
+
+.gmail-icon {
+  background: #db4437;
+}
+
+.telegram-icon {
+  background: #229ED9;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+  .social-section {
+    padding: 50px 5%;
+  }
+
+  .social-list {
+    gap: 12px;
+  }
+
+  .social-link {
+    padding: 13px 15px;
+    font-size: 15px;
+  }
+
+  .social-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 19px;
+  }
+
 }
 
 
@@ -559,131 +671,7 @@ footer p {
   }
 
 }
-/* ================================
-   SOCIAL MEDIA ICONS
-================================ */
 
-.social-intro {
-  color: #999;
-  margin-bottom: 30px;
-}
-
-.social-icons {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 18px;
-}
-
-.social-icon {
-  width: 58px;
-  height: 58px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  border-radius: 50%;
-
-  text-decoration: none;
-
-  font-size: 27px;
-  font-weight: bold;
-
-  color: #ffffff;
-
-  background: #111;
-
-  border: 2px solid #333;
-
-  transition: 0.3s ease;
-
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
-}
-
-.social-icon:hover {
-  transform: translateY(-6px) scale(1.08);
-}
-
-
-/* X */
-
-.x-icon {
-  background: #000;
-  border-color: #777;
-}
-
-
-/* WhatsApp */
-
-.whatsapp-icon {
-  background: #25D366;
-  border-color: #25D366;
-}
-
-
-/* YouTube */
-
-.youtube-icon {
-  background: #ff0000;
-  border-color: #ff0000;
-}
-
-
-/* TikTok */
-
-.tiktok-icon {
-  background: #080808;
-  border-color: #ffffff;
-}
-
-
-/* Instagram */
-
-.instagram-icon {
-  background: linear-gradient(
-    135deg,
-    #833ab4,
-    #fd1d1d,
-    #fcb045
-  );
-  border-color: #ffffff;
-}
-
-
-/* Facebook */
-
-.facebook-icon {
-  background: #1877F2;
-  border-color: #1877F2;
-}
-
-
-/* Audiomack */
-
-.audiomack-icon {
-  background: #111;
-  border-color: #d4af37;
-  color: #d4af37;
-}
-
-
-/* Mobile social icons */
-
-@media (max-width: 420px) {
-
-  .social-icons {
-    gap: 12px;
-  }
-
-  .social-icon {
-    width: 52px;
-    height: 52px;
-    font-size: 24px;
-  }
-
-}
 /* =========================
    ACM DEGREAT ADMIN DASHBOARD
    ========================= */
