@@ -910,6 +910,7 @@ footer p {
     line-height: 1.7;
     color: #475569;
 }
+
 /* WHATSAPP CHANNEL SECTION */
 
 .whatsapp-channel-section {
@@ -919,21 +920,22 @@ footer p {
 .whatsapp-channel-card {
     max-width: 750px;
     margin: 30px auto;
-    padding: 30px;
+    padding: 35px 25px;
     background: #111827;
     border: 1px solid #25D366;
-    border-radius: 15px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.12);
     text-align: center;
 }
 
 .whatsapp-channel-icon {
     font-size: 55px;
-    margin-bottom: 15px;
+    margin-bottom: 18px;
 }
 
 .whatsapp-channel-card h3 {
     color: #25D366;
-    margin-bottom: 15px;
+    margin-bottom: 18px;
 }
 
 .whatsapp-channel-card p {
@@ -945,9 +947,25 @@ footer p {
     display: inline-block;
     background: #25D366;
     color: #ffffff;
-    padding: 12px 22px;
-    border-radius: 8px;
+    padding: 13px 24px;
+    border-radius: 30px;
     text-decoration: none;
     font-weight: bold;
-    margin-top: 15px;
+    margin-top: 18px;
+    transition: 0.3s ease;
+}
+
+.whatsapp-channel-card .btn.whatsapp:hover {
+    background: #128C7E;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    .whatsapp-channel-card {
+        padding: 25px 18px;
+    }
+
+    .whatsapp-channel-card h3 {
+        font-size: 21px;
+    }
 }
