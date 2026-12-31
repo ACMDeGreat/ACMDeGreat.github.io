@@ -1,0 +1,274 @@
+
+/* =====================================
+   ACMDEGREAT DOCUMENT LIBRARY
+   Light • Colourful • Animated • Modern
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #f0f8ff, #ffffff, #f3fff7);
+  color: #172554;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+
+.library-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid #e0e7ff;
+}
+
+.brand {
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 900;
+  color: #0759c7;
+}
+
+.header-label {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #16a34a;
+}
+
+/* MAIN CONTAINER */
+
+.library-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 0;
+}
+
+/* WELCOME SECTION */
+
+.welcome-section {
+  text-align: center;
+  padding: 45px 15px 75px;
+  position: relative;
+}
+
+.eyebrow {
+  color: #e11d48;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.welcome-section h1 {
+  font-size: clamp(38px, 8vw, 75px);
+  font-weight: 900;
+  line-height: 1.15;
+  color: #172554;
+  margin-bottom: 20px;
+}
+
+.welcome-section h1 span {
+  background: linear-gradient(
+    90deg,
+    #0759c7,
+    #e11d48,
+    #16a34a,
+    #9333ea,
+    #0759c7
+  );
+  background-size: 300% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: movingGradient 6s linear infinite;
+}
+
+@keyframes movingGradient {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 300% center;
+  }
+}
+
+.welcome-text {
+  max-width: 550px;
+  margin: auto;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* DOCUMENT SECTION */
+
+.documents-section {
+  padding: 35px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 25px;
+  box-shadow: 0 15px 45px rgba(30, 64, 175, 0.08);
+  backdrop-filter: blur(15px);
+}
+
+.documents-section h2 {
+  font-size: 27px;
+  color: #0759c7;
+  margin-bottom: 10px;
+}
+
+.section-description {
+  color: #64748b;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* DOCUMENT CARDS */
+
+.document-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.document-card {
+  padding: 27px 22px;
+  background: linear-gradient(145deg, #ffffff, #f0f7ff);
+  border: 1px solid #dbeafe;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.document-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 35px rgba(37, 99, 235, 0.15);
+}
+
+.document-icon {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.document-card h3 {
+  font-size: 19px;
+  color: #172554;
+  margin-bottom: 12px;
+}
+
+.document-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.open-document {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(100deg, #0759c7, #7c3aed);
+  padding: 12px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+.open-document:hover {
+  transform: scale(1.05);
+}
+
+/* BACK HOME */
+
+.back-home {
+  display: inline-block;
+  margin-top: 35px;
+  color: #0759c7;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 13px 20px;
+  border: 1px solid #bfdbfe;
+  border-radius: 30px;
+  transition: 0.3s ease;
+}
+
+.back-home:hover {
+  background: #0759c7;
+  color: white;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  color: #64748b;
+  font-size: 13px;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+
+  .library-header {
+    padding: 18px 5%;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .header-label {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .library-container {
+    padding: 35px 0;
+  }
+
+  .welcome-section {
+    padding: 35px 5px 50px;
+  }
+
+  .documents-section {
+    padding: 22px 17px;
+  }
+
+  .documents-section h2 {
+    font-size: 23px;
+  }
+
+  .document-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+/* ACCESSIBILITY: REDUCE MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
