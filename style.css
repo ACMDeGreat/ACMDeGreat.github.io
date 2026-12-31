@@ -947,3 +947,37 @@ footer p {
         font-size: 21px;
     }
 }
+/* =================================
+   ACMDeGreat DOCUMENT LIBRARY LINK
+================================= */
+
+.navbar nav a.library-link {
+  background: linear-gradient(
+    120deg,
+    #0759ff,
+    #e52335,
+    #08a653
+  );
+  color: #ffffff !important;
+  padding: 10px 16px;
+  border-radius: 25px;
+  font-weight: bold;
+  display: inline-block;
+  box-shadow: 0 0 12px rgba(0, 110, 255, 0.4);
+  transition: all 0.4s ease;
+  animation: libraryGlow 3s infinite alternate;
+}
+
+.navbar nav a.library-link:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 0 22px rgba(0, 180, 100, 0.7);
+}
+
+@keyframes libraryGlow {
+  from {
+    filter: brightness(0.9);
+  }
+  to {
+    filter: brightness(1.25);
+  }
+}
