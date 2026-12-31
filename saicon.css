@@ -426,3 +426,95 @@ main {
       0 0 45px #a855ff;
   }
 }
+/* WHATSAPP GLOWING BUTTONS */
+
+.whatsapp-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin: 40px auto 25px;
+}
+
+.whatsapp-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 25px;
+    min-width: 250px;
+
+    color: #ffffff !important;
+    text-decoration: none !important;
+
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    background: linear-gradient(
+        135deg,
+        #064d28,
+        #00a84f,
+        #075b32
+    );
+
+    border: 2px solid #00ff88;
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 10px #00ff88,
+        0 0 25px #00ff88,
+        0 0 45px rgba(0, 255, 136, 0.6);
+
+    animation: whatsappGlow 3s infinite alternate;
+
+    transition: 0.4s ease;
+}
+
+/* MOVING GLOW */
+
+@keyframes whatsappGlow {
+    0% {
+        border-color: #00ff88;
+        box-shadow:
+            0 0 10px #00ff88,
+            0 0 25px #00ff88;
+    }
+
+    50% {
+        border-color: #00d9ff;
+        box-shadow:
+            0 0 15px #00d9ff,
+            0 0 35px #00d9ff;
+    }
+
+    100% {
+        border-color: #ff00ff;
+        box-shadow:
+            0 0 15px #ff00ff,
+            0 0 35px #ff00ff;
+    }
+}
+
+/* ARROW */
+
+.wa-arrow {
+    font-size: 23px;
+    color: white;
+}
+
+/* BUTTON HOVER */
+
+.whatsapp-btn:hover {
+    transform: scale(1.06);
+    background: linear-gradient(
+        135deg,
+        #00a84f,
+        #00e676
+    );
+
+    box-shadow:
+        0 0 20px #00ff88,
+        0 0 45px #00ff88;
+}
