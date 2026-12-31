@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ACMDeGreat | Document Reader</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #172554;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 5%;
+      background: white;
+      box-shadow: 0 3px 15px #0000000d;
+    }
+
+    header h2 {
+      color: #0759c7;
+      font-size: 20px;
+    }
+
+    .back-button {
+      background: #0759c7;
+      color: white;
+      text-decoration: none;
+      padding: 11px 17px;
+      border-radius: 25px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    main {
+      width: 94%;
+      max-width: 1100px;
+      margin: 30px auto;
+    }
+
+    .reader-heading {
+      margin-bottom: 20px;
+    }
+
+    .reader-heading h1 {
+      font-size: 25px;
+      margin-bottom: 8px;
+    }
+
+    .reader-heading p {
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    .viewer {
+      width: 100%;
+      height: 75vh;
+      min-height: 450px;
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 30px #00000012;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .message {
+      padding: 35px 20px;
+      text-align: center;
+      color: #64748b;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #64748b;
+      font-size: 12px;
+    }
+
+    @media (max-width: 600px) {
+      header h2 {
+        font-size: 16px;
+      }
+
+      .reader-heading h1 {
+        font-size: 21px;
+      }
+
+      .viewer {
+        height: 70vh;
+        min-height: 400px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>ACMDeGreat</h2>
+    <a href="documents.html" class="back-button">
+      ← Back to Library
+    </a>
+  </header>
+
+  <main>
+
+    <section class="reader-heading">
+      <h1>Document Reader</h1>
+      <p>Read the document below.</p>
+    </section>
+
+    <section class="viewer" id="viewer">
+      <div class="message">
+        Loading document...
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 ACMDeGreat. All rights reserved.
+  </footer>
+
+  <script>
+    const parameters = new URLSearchParams(window.location.search);
+    const file = parameters.get("file");
+    const viewer = document.getElementById("viewer");
+
+    if (file && file.toLowerCase().endsWith(".pdf")) {
+      const frame = document.createElement("iframe");
+
+      frame.src = file + "#toolbar=1&navpanes=0";
+      frame.title = "Document reader";
+
+      viewer.innerHTML = "";
+      viewer.appendChild(frame);
+    } else {
+      viewer.innerHTML = `
+        <div class="message">
+          <h3>Document not available</h3>
+          <p>Please return to the library and select a valid PDF.</p>
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
