@@ -1,0 +1,201 @@
+
+/* =========================================
+   SAICON ECOSYSTEM
+   PREMIUM LIVING NEON DESIGN
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(0, 140, 255, .25), transparent 35%),
+    radial-gradient(circle at 90% 30%, rgba(255, 0, 120, .18), transparent 35%),
+    radial-gradient(circle at 50% 90%, rgba(0, 255, 120, .16), transparent 40%),
+    #050b19;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+
+.saicon-header {
+  position: relative;
+  text-align: center;
+  padding: 55px 20px 65px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at center, rgba(0, 180, 255, .2), transparent 65%),
+    linear-gradient(135deg, #071326, #10103a, #071326);
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(
+    90deg,
+    red,
+    orange,
+    lime,
+    cyan,
+    blue,
+    violet
+  ) 1;
+  box-shadow:
+    0 10px 35px rgba(0, 180, 255, .2),
+    0 0 45px rgba(120, 0, 255, .15);
+}
+
+.saicon-back {
+  display: inline-block;
+  margin-bottom: 35px;
+  padding: 11px 18px;
+  border: 1px solid #00d9ff;
+  border-radius: 30px;
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 0 12px rgba(0, 217, 255, .5);
+}
+
+.saicon-header p {
+  color: #00eaff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 5px;
+  text-shadow: 0 0 12px #00eaff;
+}
+
+.saicon-header h1 {
+  margin: 20px 0;
+  font-size: clamp(30px, 7vw, 55px);
+  font-weight: 900;
+  background: linear-gradient(
+    90deg,
+    #00eaff,
+    #00ff80,
+    #fff000,
+    #ff348d,
+    #a855ff,
+    #00eaff
+  );
+  background-size: 300% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: saiconColorMove 6s linear infinite;
+  filter: drop-shadow(0 0 12px rgba(0, 200, 255, .5));
+}
+
+.saicon-header h2 {
+  font-size: clamp(14px, 3vw, 21px);
+  color: #ffffff;
+  text-shadow:
+    0 0 8px #00eaff,
+    0 0 18px #008cff,
+    0 0 25px #00ff80;
+}
+
+/* MAIN CONTENT */
+
+main {
+  width: min(1100px, 100%);
+  margin: auto;
+  padding: 30px 18px;
+}
+
+.saicon-intro,
+.saicon-components {
+  position: relative;
+  margin: 25px 0;
+  padding: 35px 22px;
+  text-align: center;
+  border: 1px solid rgba(0, 220, 255, .5);
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at top left, rgba(0, 180, 255, .13), transparent 50%),
+    radial-gradient(circle at bottom right, rgba(180, 0, 255, .13), transparent 50%),
+    rgba(8, 19, 43, .9);
+  box-shadow:
+    0 0 15px rgba(0, 200, 255, .2),
+    0 0 35px rgba(0, 100, 255, .12),
+    inset 0 0 25px rgba(0, 200, 255, .06);
+}
+
+.saicon-intro h2,
+.saicon-components h2 {
+  margin-bottom: 20px;
+  color: #00eaff;
+  font-size: 27px;
+  text-shadow:
+    0 0 8px #00eaff,
+    0 0 20px #0077ff;
+}
+
+.saicon-intro p,
+.saicon-components > p {
+  max-width: 700px;
+  margin: 12px auto;
+  color: #dcecff;
+  line-height: 1.9;
+  font-size: 15px;
+  text-shadow: 0 0 8px rgba(0, 170, 255, .25);
+}
+
+/* FOOTER */
+
+.saicon-footer {
+  padding: 35px 20px;
+  text-align: center;
+  background: #030817;
+  border-top: 1px solid rgba(0, 220, 255, .5);
+  box-shadow: 0 -5px 30px rgba(0, 150, 255, .15);
+}
+
+.saicon-footer p {
+  margin: 10px 0;
+  color: #c5dfff;
+}
+
+.saicon-footer a {
+  display: inline-block;
+  margin: 12px 0;
+  color: #00eaff;
+  text-decoration: none;
+  text-shadow: 0 0 10px #00eaff;
+}
+
+/* ANIMATION */
+
+@keyframes saiconColorMove {
+  from {
+    background-position: 0% center;
+  }
+
+  to {
+    background-position: 300% center;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .saicon-header {
+    padding: 40px 15px 50px;
+  }
+
+  .saicon-intro,
+  .saicon-components {
+    padding: 28px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .saicon-header h1 {
+    animation: none;
+  }
+}
