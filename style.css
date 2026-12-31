@@ -1,4 +1,82 @@
-/* ================================
+/* =====================================
+   ACMDeGreat RAINBOW DOCUMENT BUTTON
+   Moving Multicolour Animation
+===================================== */
+
+.library-rainbow-btn {
+    display: inline-block;
+    position: relative;
+    isolation: isolate;
+    padding: 16px 30px;
+    margin-top: 20px;
+
+    color: #ffffff;
+    background: #101820;
+
+    border: 3px solid transparent;
+    border-radius: 12px;
+
+    background:
+      linear-gradient(#101820, #101820) padding-box,
+      linear-gradient(
+        120deg,
+        red,
+        orange,
+        yellow,
+        lime,
+        green,
+        cyan,
+        blue,
+        purple,
+        magenta,
+        red
+      ) border-box;
+
+    background-size: 100% 100%, 400% 400%;
+
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+
+    animation: libraryRainbow 5s linear infinite;
+
+    box-shadow:
+      0 0 12px rgba(0, 255, 100, 0.25),
+      0 0 20px rgba(0, 150, 255, 0.2);
+
+    transition: transform 0.3s ease;
+}
+
+@keyframes libraryRainbow {
+    0% {
+        background-position: 0% 50%, 0% 50%;
+    }
+
+    50% {
+        background-position: 0% 50%, 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%, 0% 50%;
+    }
+}
+
+.library-rainbow-btn:hover {
+    transform: scale(1.06);
+
+    box-shadow:
+      0 0 15px red,
+      0 0 25px blue,
+      0 0 35px green;
+}
+
+/* Mobile adjustment */
+@media (max-width: 600px) {
+    .library-rainbow-btn {
+        padding: 14px 20px;
+        font-size: 14px;
+    }
+}/* ================================
    ACMDeGreat PERSONAL WEBSITE
    Black • Silver • Gold • Blue • Red
    WhatsApp Green
