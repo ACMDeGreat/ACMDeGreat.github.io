@@ -400,3 +400,29 @@ main {
     animation: none;
   }
 }
+.saicon-whatsapp-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.saicon-whatsapp-button {
+  animation: saiconWhatsAppGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes saiconWhatsAppGlow {
+  from {
+    box-shadow:
+      0 0 10px #00ff80,
+      0 0 20px #00c853;
+  }
+
+  to {
+    box-shadow:
+      0 0 18px #00ff80,
+      0 0 35px #00eaff,
+      0 0 45px #a855ff;
+  }
+}
